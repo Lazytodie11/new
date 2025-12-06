@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 9af6d3f8780da4affab1b4fb3c2af0e0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - BackgroundSprite: {fileID: 21300000, guid: 9d10c58da6091401cbffe9b9a8bdcec2, type: 3}
+  - PlanetPrefab: {fileID: 8776088359122178284, guid: 8d5b526f15be2431d85f1eee50e05ed3, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
